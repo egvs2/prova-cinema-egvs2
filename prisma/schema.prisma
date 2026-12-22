@@ -1,0 +1,45 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Sala {
+  id       Int      @id @default(autoincrement())
+  nome     String
+  complexo String
+  sessoes  Sessao[]
+}
+
+model Sessao {
+  id        Int        @id @default(autoincrement())
+  filme     String
+  data      String
+  lotacao   Int
+  salaId    Int
+  sala      Sala       @relation(fields: [salaId], references: [id])
+  ingressos Ingresso[]
+}
+
+model Cliente {
+  id        Int        @id @default(autoincrement())
+  nome      String
+  email     String     @unique
+  ingressos Ingresso[]
+}
+
+model Ingresso {
+  id        Int     @id @default(autoincrement())
+  clienteId Int
+  sessaoId  Int
+  cliente   Cliente @relation(fields: [clienteId], references: [id])
+  sessao    Sessao  @relation(fields: [sessaoId], references: [id])
+
+  @@unique([clienteId, sessaoId])
+}

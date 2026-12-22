@@ -1,0 +1,31 @@
+{
+  "name": "prova-cinema-egvs2",
+  "version": "1.0.0",
+  "description": "**Aplicação:** Cinema — uma rede de salas e suas sessões · **Modalidade:** Individual, em sala · **Do zero (sem template)**   **Duração:** 2h30 · **Pontuação:** 100 pontos — 50 do autograder + 50 da avaliação do professor · **+ até 20 de bônus (autograder)**   **Ferramenta:** VSCodium (ou o editor de sua preferência) · **Ambiente:** internet liberada.   **Consulta:** LIBERADA — pode usar qualquer recurso: IA/LLM (ChatGPT, Copilot, Gemini...), buscas na web, documentação, seu caderno.   **Individual:** cada aluno cria e entrega o seu próprio repositório. Pode usar qualquer recurso, mas a entrega é sua.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/egvs2/prova-cinema-egvs2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/egvs2/prova-cinema-egvs2/issues"
+  },
+  "homepage": "https://github.com/egvs2/prova-cinema-egvs2#readme",
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-ejs-layouts": "^2.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "prisma": "^6.19.3"
+  }
+}
