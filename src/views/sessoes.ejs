@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sessões do Cinema</title>
+</head>
+<body>
+  <h1>Sessões Cadastradas</h1>
+  <% if (sessoes.length === 0) { %>
+    <p>Nenhuma sessão cadastrada ainda.</p>
+  <% } else { %>
+    <ul>
+      <% sessoes.forEach((sessao) => { %>
+        <li>
+          <strong><%= sessao.filme %></strong> — <%= sessao.data %> |
+          Lotação: <%= sessao.lotacao %> |
+          Sala: <%= sessao.sala.nome %>
+        </li>
+      <% }) %>
+    </ul>
+  <% } %>
+</body>
+</html>
